@@ -138,7 +138,7 @@ I enjoy building practical solutions using **Python, SQL, Machine Learning, Deep
 
 ### 🔹 Data Science & AI/ML Intern — Malhotra IT Innovation
 
-**Jan 2026 – June 2026**
+**Sep 2026 – Nov 2026**
 
 - Worked on real-world **Data Science and Python-based projects**
 - Performed **data preprocessing, cleaning and analysis**
