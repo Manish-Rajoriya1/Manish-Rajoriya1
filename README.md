@@ -136,9 +136,9 @@ I enjoy building practical solutions using **Python, SQL, Machine Learning, Deep
 ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
 # 💼 Professional Experience
 
-### 🔹 Data Science & AI/ML Intern — Malhotra IT Innovation
+### 🔹 Data Science & AI/ML Intern — Tech Malhotra IT Innovation
 
-**Sep 2026 – Nov 2026**
+**Sep 2026 – Present**
 
 - Worked on real-world **Data Science and Python-based projects**
 - Performed **data preprocessing, cleaning and analysis**
